@@ -24,7 +24,6 @@ function formatRulerLabel(mm: number, unit: RulerUnit): string {
 }
 
 export function Ruler({ orientation, lengthPx, mmPerPixel, originOffsetPx, gridSizeMm, unit = 'mm' }: RulerProps) {
-  const lengthMm = lengthPx * mmPerPixel;
   const mmMin = -originOffsetPx * mmPerPixel;
   const mmMax = (lengthPx - originOffsetPx) * mmPerPixel;
   const labelInterval = gridSizeMm * Math.max(1, Math.ceil(10 / gridSizeMm));

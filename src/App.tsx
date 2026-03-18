@@ -6,7 +6,7 @@ import { CalibrationPanel } from './components/CalibrationPanel';
 import { CreditCardMeasureOverlay } from './components/CreditCardMeasureOverlay';
 import { MeasureOverlay } from './components/MeasureOverlay';
 import { ZoomWarning } from './components/ZoomWarning';
-import { Ruler, VERTICAL_RULER_WIDTH } from './components/Ruler';
+import { Ruler, VERTICAL_RULER_WIDTH, type RulerUnit } from './components/Ruler';
 import { Canvas } from './components/Canvas';
 import { CadCanvas } from './components/CadCanvas';
 import type { Circle, Rectangle } from './types';

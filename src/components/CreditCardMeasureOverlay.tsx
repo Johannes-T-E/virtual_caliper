@@ -45,7 +45,6 @@ function IncDecButtons({
 const MIN_GAP = 40;
 const BORDER_WIDTH = 4;
 const RED = '#e53935';
-const WHITE = '#ffffff';
 
 interface CreditCardMeasureOverlayProps {
   onComplete: (measuredPixels: number, useWidth: boolean) => void;

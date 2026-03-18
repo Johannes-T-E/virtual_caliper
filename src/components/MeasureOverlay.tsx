@@ -196,8 +196,6 @@ export function MeasureOverlay({ onClose, mmPerPixel, onSaveVariable, devicePixe
     setTimeout(() => setSavedMessage(null), 2000);
   }, [saveName, mode, angleDeg, measuredMm, onSaveVariable]);
 
-  const displayValue = mode === 'angle' ? angleDeg : measuredMm;
-  const displayUnit = mode === 'angle' ? '°' : 'mm';
   const displayLabel =
     mode === 'diameter'
       ? `Ø ${measuredMm.toFixed(2)} mm (r: ${(measuredMm / 2).toFixed(2)} mm)`
@@ -335,7 +333,6 @@ export function MeasureOverlay({ onClose, mmPerPixel, onSaveVariable, devicePixe
             onAdjust={handleAdjust}
             BAR_HIT_WIDTH={BAR_HIT_WIDTH}
             RED={RED}
-            WHITE={WHITE}
           />
         ) : (
           <BarMeasureUI
@@ -346,7 +343,6 @@ export function MeasureOverlay({ onClose, mmPerPixel, onSaveVariable, devicePixe
             onAdjust={handleAdjust}
             BAR_HIT_WIDTH={BAR_HIT_WIDTH}
             RED={RED}
-            WHITE={WHITE}
           />
         )}
       </div>
@@ -458,7 +454,6 @@ function BarMeasureUI({
   onAdjust,
   BAR_HIT_WIDTH,
   RED,
-  WHITE,
 }: {
   horizontal: boolean;
   left: number;
@@ -467,7 +462,6 @@ function BarMeasureUI({
   onAdjust: (side: 'left' | 'right', delta: number) => void;
   BAR_HIT_WIDTH: number;
   RED: string;
-  WHITE: string;
 }) {
   if (horizontal) {
     return (
